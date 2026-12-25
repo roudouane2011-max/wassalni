@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wassalni: system anchors everywhere; tda.dz additionally trusts
+     the Sectigo Root R46 (missing from the Android 13 system store),
+     whose chain the TDA webradio servers present without a cross-sign.
+     Added 2026-11-30 by patch-tda-trust.mjs. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    <domain-config>
+        <domain includeSubdomains="true">tda.dz</domain>
+        <trust-anchors>
+            <certificates src="system"/>
+            <certificates src="@raw/sectigo_r46"/>
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

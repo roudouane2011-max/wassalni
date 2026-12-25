@@ -1,0 +1,37 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+**/secrets/
+**/*secret*.env
+key.properties
+local.properties
+secrets.properties
+google-services.json
+google-services-*.json
+*.jks
+*.keystore
+*.p12
+*.pfx
+*-private*.pem
+license-private.pem
+
+# Build / tooling
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.idea/
+*.iml
+.flutter-plugins-dependencies
+**/ephemeral/
+**/Pods/
+**/.symlinks/
+node_modules/
+dist/
+*.apk
+*.aab
+*.exe
+*.log
+*.bak
+*.bak-*
+.freebuff/

@@ -1,0 +1,58 @@
+name: wassalni_v2_app
+description: "Wassalni58 V2 - ride hailing for El Menia (local-first rebuild)."
+publish_to: 'none'
+version: 5.4.15+555
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  google_maps_flutter: ^2.19.0
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.3
+  firebase_crashlytics: ^4.1.0
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  web_socket_channel: ^3.0.1
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  record: ^6.1.2
+  just_audio: ^0.10.5
+  audio_service: ^0.18.17
+  audio_session: ^0.1.25
+  file_picker: ^10.2.4
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/map_styles/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-ExtraBold.ttf
+          weight: 800
+
+# wassalni-poi-fork: POI name+position side channel (third_party/FORK-README.md)
+dependency_overrides:
+  google_maps_flutter_android:
+    path: ../third_party/google_maps_flutter_android
